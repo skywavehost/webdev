@@ -3,48 +3,326 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Live Code Preview</title>
+    <title>CyberShield - Advanced Cybersecurity Solutions</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="container">
-        <header>
-            <h1>Live Code Preview</h1>
-            <p>Write HTML, CSS, and JavaScript to see instant results</p>
-        </header>
-
-        <div class="editor-container">
-            <div class="editor-section">
-                <div class="editor-header">
-                    <span class="editor-title">HTML</span>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo">
+                    <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M20 2L4 10V18C4 27.4 10.6 36.16 20 38C29.4 36.16 36 27.4 36 18V10L20 2Z" fill="url(#shield-gradient)"/>
+                        <path d="M20 12L14 15V19C14 22.7 16.3 26.08 20 27C23.7 26.08 26 22.7 26 19V15L20 12Z" fill="#0a0e27"/>
+                        <defs>
+                            <linearGradient id="shield-gradient" x1="4" y1="2" x2="36" y2="38" gradientUnits="userSpaceOnUse">
+                                <stop offset="0%" stop-color="#00d4ff"/>
+                                <stop offset="100%" stop-color="#0066ff"/>
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                    <span>CyberShield</span>
                 </div>
-                <textarea id="html-code" class="code-editor" placeholder="Enter HTML code here..."></textarea>
-            </div>
-
-            <div class="editor-section">
-                <div class="editor-header">
-                    <span class="editor-title">CSS</span>
-                </div>
-                <textarea id="css-code" class="code-editor" placeholder="Enter CSS code here..."></textarea>
-            </div>
-
-            <div class="editor-section">
-                <div class="editor-header">
-                    <span class="editor-title">JavaScript</span>
-                </div>
-                <textarea id="js-code" class="code-editor" placeholder="Enter JavaScript code here..."></textarea>
+                <ul class="nav-links">
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact" class="btn-primary">Get Started</a></li>
+                </ul>
             </div>
         </div>
+    </nav>
 
-        <div class="preview-section">
-            <div class="preview-header">
-                <span class="preview-title">Preview</span>
-                <button id="refresh-btn" class="refresh-btn">Refresh</button>
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="glitch" data-text="Defend Your Digital Future">Defend Your Digital Future</h1>
+                    <p class="hero-description">
+                        Enterprise-grade cybersecurity solutions powered by AI and machine learning.
+                        Protect your business from evolving threats with real-time monitoring and advanced threat detection.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#contact" class="btn btn-primary">Request Demo</a>
+                        <a href="#services" class="btn btn-secondary">Learn More</a>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <div class="stat-number">99.9%</div>
+                            <div class="stat-label">Uptime</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">500K+</div>
+                            <div class="stat-label">Threats Blocked</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">24/7</div>
+                            <div class="stat-label">Monitoring</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="cyber-grid">
+                        <div class="grid-line"></div>
+                        <div class="grid-line"></div>
+                        <div class="grid-line"></div>
+                        <div class="grid-line"></div>
+                        <div class="grid-line"></div>
+                    </div>
+                    <div class="floating-shield">
+                        <svg width="300" height="300" viewBox="0 0 300 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M150 30L60 75V140C60 205.5 99 266.2 150 285C201 266.2 240 205.5 240 140V75L150 30Z" stroke="url(#main-gradient)" stroke-width="3" fill="rgba(0, 212, 255, 0.05)"/>
+                            <circle cx="150" cy="150" r="50" stroke="#00d4ff" stroke-width="2" fill="none" opacity="0.6">
+                                <animate attributeName="r" values="50;55;50" dur="2s" repeatCount="indefinite"/>
+                                <animate attributeName="opacity" values="0.6;1;0.6" dur="2s" repeatCount="indefinite"/>
+                            </circle>
+                            <circle cx="150" cy="150" r="70" stroke="#0066ff" stroke-width="2" fill="none" opacity="0.4">
+                                <animate attributeName="r" values="70;75;70" dur="3s" repeatCount="indefinite"/>
+                                <animate attributeName="opacity" values="0.4;0.8;0.4" dur="3s" repeatCount="indefinite"/>
+                            </circle>
+                            <defs>
+                                <linearGradient id="main-gradient" x1="60" y1="30" x2="240" y2="285">
+                                    <stop offset="0%" stop-color="#00d4ff"/>
+                                    <stop offset="100%" stop-color="#0066ff"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                </div>
             </div>
-            <iframe id="preview-frame" class="preview-frame"></iframe>
         </div>
-    </div>
+    </section>
 
-    <script src="script.js"></script>
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">Our Services</h2>
+            <p class="section-subtitle">Comprehensive security solutions tailored to your needs</p>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="50" height="50" viewBox="0 0 50 50" fill="none">
+                            <rect x="10" y="10" width="30" height="30" rx="5" stroke="#00d4ff" stroke-width="2"/>
+                            <path d="M25 20V30M20 25H30" stroke="#00d4ff" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h3>Threat Detection</h3>
+                    <p>AI-powered real-time threat detection and prevention to safeguard your infrastructure from sophisticated attacks.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="50" height="50" viewBox="0 0 50 50" fill="none">
+                            <circle cx="25" cy="25" r="15" stroke="#00d4ff" stroke-width="2"/>
+                            <circle cx="25" cy="25" r="5" fill="#00d4ff"/>
+                        </svg>
+                    </div>
+                    <h3>Penetration Testing</h3>
+                    <p>Comprehensive security audits and penetration testing to identify vulnerabilities before attackers do.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="50" height="50" viewBox="0 0 50 50" fill="none">
+                            <path d="M15 20H35V35C35 37.76 32.76 40 30 40H20C17.24 40 15 37.76 15 35V20Z" stroke="#00d4ff" stroke-width="2"/>
+                            <rect x="20" y="10" width="10" height="12" rx="5" stroke="#00d4ff" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3>Security Consulting</h3>
+                    <p>Expert guidance on security best practices, compliance, and strategic security roadmap development.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="50" height="50" viewBox="0 0 50 50" fill="none">
+                            <path d="M25 10L15 15V22.5C15 28.85 19.15 34.7 25 36C30.85 34.7 35 28.85 35 22.5V15L25 10Z" stroke="#00d4ff" stroke-width="2"/>
+                            <path d="M22 25L24 27L28 23" stroke="#00d4ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3>Incident Response</h3>
+                    <p>24/7 rapid response team ready to contain, investigate, and remediate security incidents.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="50" height="50" viewBox="0 0 50 50" fill="none">
+                            <rect x="12" y="18" width="26" height="20" rx="2" stroke="#00d4ff" stroke-width="2"/>
+                            <path d="M18 18V15C18 11.13 21.13 8 25 8C28.87 8 32 11.13 32 15V18" stroke="#00d4ff" stroke-width="2"/>
+                            <circle cx="25" cy="28" r="3" fill="#00d4ff"/>
+                        </svg>
+                    </div>
+                    <h3>Compliance Management</h3>
+                    <p>Navigate complex regulatory requirements with our compliance expertise in GDPR, SOC2, ISO 27001.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="50" height="50" viewBox="0 0 50 50" fill="none">
+                            <path d="M10 15L25 8L40 15V25C40 33.5 33.5 41.2 25 44C16.5 41.2 10 33.5 10 25V15Z" stroke="#00d4ff" stroke-width="2"/>
+                            <path d="M25 20V28M21 24H29" stroke="#00d4ff" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h3>Security Training</h3>
+                    <p>Empower your team with cybersecurity awareness training and simulated phishing campaigns.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <div class="features-content">
+                <div class="feature-text">
+                    <h2 class="section-title">Why Choose CyberShield?</h2>
+                    <div class="feature-list">
+                        <div class="feature-item">
+                            <div class="feature-bullet"></div>
+                            <div>
+                                <h4>Advanced AI Protection</h4>
+                                <p>Machine learning algorithms that adapt to new threats in real-time</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-bullet"></div>
+                            <div>
+                                <h4>Zero-Trust Architecture</h4>
+                                <p>Never trust, always verify - comprehensive identity and access management</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-bullet"></div>
+                            <div>
+                                <h4>Global Threat Intelligence</h4>
+                                <p>Leverage insights from millions of security events worldwide</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-bullet"></div>
+                            <div>
+                                <h4>Seamless Integration</h4>
+                                <p>Easy integration with your existing security infrastructure</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="feature-visual">
+                    <div class="security-dashboard">
+                        <div class="dashboard-header">
+                            <div class="dashboard-title">Security Dashboard</div>
+                            <div class="status-indicator">
+                                <span class="status-dot"></span>
+                                <span>All Systems Secure</span>
+                            </div>
+                        </div>
+                        <div class="dashboard-content">
+                            <div class="metric">
+                                <div class="metric-label">Threats Blocked Today</div>
+                                <div class="metric-value">1,247</div>
+                            </div>
+                            <div class="metric">
+                                <div class="metric-label">Active Protections</div>
+                                <div class="metric-value">98</div>
+                            </div>
+                            <div class="metric">
+                                <div class="metric-label">Response Time</div>
+                                <div class="metric-value">< 1ms</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">Trusted by Industry Leaders</h2>
+            <p class="section-subtitle">Join thousands of organizations protecting their digital assets with CyberShield</p>
+            <div class="trust-grid">
+                <div class="trust-item">
+                    <div class="trust-number">500+</div>
+                    <div class="trust-label">Enterprise Clients</div>
+                </div>
+                <div class="trust-item">
+                    <div class="trust-number">50M+</div>
+                    <div class="trust-label">Protected Endpoints</div>
+                </div>
+                <div class="trust-item">
+                    <div class="trust-number">15+</div>
+                    <div class="trust-label">Years Experience</div>
+                </div>
+                <div class="trust-item">
+                    <div class="trust-number">100%</div>
+                    <div class="trust-label">Customer Satisfaction</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section id="contact" class="cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Secure Your Future?</h2>
+                <p>Get started with a free security assessment and discover how CyberShield can protect your business.</p>
+                <div class="cta-buttons">
+                    <a href="#" class="btn btn-primary btn-large">Schedule Free Assessment</a>
+                    <a href="#" class="btn btn-secondary btn-large">Contact Sales</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <svg width="30" height="30" viewBox="0 0 40 40" fill="none">
+                            <path d="M20 2L4 10V18C4 27.4 10.6 36.16 20 38C29.4 36.16 36 27.4 36 18V10L20 2Z" fill="url(#footer-gradient)"/>
+                            <defs>
+                                <linearGradient id="footer-gradient" x1="4" y1="2" x2="36" y2="38">
+                                    <stop offset="0%" stop-color="#00d4ff"/>
+                                    <stop offset="100%" stop-color="#0066ff"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                        <span>CyberShield</span>
+                    </div>
+                    <p class="footer-description">Advanced cybersecurity solutions for the modern enterprise.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Solutions</h4>
+                    <ul>
+                        <li><a href="#">Threat Detection</a></li>
+                        <li><a href="#">Penetration Testing</a></li>
+                        <li><a href="#">Security Consulting</a></li>
+                        <li><a href="#">Incident Response</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Security</a></li>
+                        <li><a href="#">Compliance</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 CyberShield. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
 </body>
 </html>
