@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Live Code Preview</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Live Code Preview</h1>
+            <p>Write HTML, CSS, and JavaScript to see instant results</p>
+        </header>
+
+        <div class="editor-container">
+            <div class="editor-section">
+                <div class="editor-header">
+                    <span class="editor-title">HTML</span>
+                </div>
+                <textarea id="html-code" class="code-editor" placeholder="Enter HTML code here..."></textarea>
+            </div>
+
+            <div class="editor-section">
+                <div class="editor-header">
+                    <span class="editor-title">CSS</span>
+                </div>
+                <textarea id="css-code" class="code-editor" placeholder="Enter CSS code here..."></textarea>
+            </div>
+
+            <div class="editor-section">
+                <div class="editor-header">
+                    <span class="editor-title">JavaScript</span>
+                </div>
+                <textarea id="js-code" class="code-editor" placeholder="Enter JavaScript code here..."></textarea>
+            </div>
+        </div>
+
+        <div class="preview-section">
+            <div class="preview-header">
+                <span class="preview-title">Preview</span>
+                <button id="refresh-btn" class="refresh-btn">Refresh</button>
+            </div>
+            <iframe id="preview-frame" class="preview-frame"></iframe>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
